@@ -1,0 +1,19 @@
+/* /ConsultLink/assets/css/instructor_profile.css */
+body{font-family:system-ui,Arial;background:#f6f7fb;margin:0}
+    .wrap{max-width:800px;margin:35px auto;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.08);padding:22px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;border:1px solid #e5e7eb;background:#fff;color:#111827;font-weight:800;text-decoration:none}
+    .btn.primary{background:#2563eb;border-color:#2563eb;color:#fff}
+    .flash{margin-top:12px;padding:10px 12px;border-radius:12px;border:1px solid transparent}
+    .flash.ok{background:#e6f9ec;border-color:#86efac;color:#166534}
+    .flash.err{background:#ffe6e6;border-color:#fecaca;color:#991b1b}
+    .card{margin-top:16px;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden}
+    .head{display:flex;gap:16px;align-items:center;padding:16px;background:#f9fafb}
+    .avatar{width:90px;height:90px;border-radius:999px;object-fit:cover;border:1px solid #e5e7eb}
+    .name{font-size:22px;font-weight:900;margin:0}
+    .muted{color:#6b7280;font-size:13px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
+    .field{padding:12px;border:1px solid #e5e7eb;border-radius:12px}
+    .label{font-size:12px;color:#6b7280;font-weight:900;text-transform:uppercase;letter-spacing:.4px}
+    .value{margin-top:6px;font-weight:800;color:#111827}
+    @media(max-width:650px){.grid{grid-template-columns:1fr}}

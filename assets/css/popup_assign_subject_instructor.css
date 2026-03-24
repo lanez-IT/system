@@ -1,0 +1,7 @@
+body{background:#fff}
+.wrap{padding:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+select{padding:10px;border:1px solid #e5e7eb;border-radius:10px}
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#f3f4f6;margin:4px 6px 0 0}
+.pill form{display:inline}
+.pill button{border:0;background:transparent;color:#dc2626;font-weight:900;cursor:pointer;margin-left:6px}

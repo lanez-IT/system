@@ -1,0 +1,17 @@
+/* /ConsultLink/assets/css/student_update_profile.css */
+body{font-family:system-ui,Arial;background:#afc8fc;margin:0}
+.wrap{max-width:620px;margin:35px auto;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.08);padding:22px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+label{display:block;margin:10px 0 6px;font-weight:900}
+input,select{width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{margin-top:14px;width:100%;padding:11px;border-radius:12px;border:0;background:#2563eb;color:#fff;font-weight:900;cursor:pointer}
+.flash{margin-top:12px;padding:10px 12px;border-radius:12px;border:1px solid transparent}
+.flash.ok{background:#e6f9ec;border-color:#86efac;color:#166534}
+.flash.err{background:#ffe6e6;border-color:#fecaca;color:#991b1b}
+.avatarRow{display:flex;gap:14px;align-items:center;margin-top:6px}
+.avatar{width:70px;height:70px;border-radius:999px;object-fit:cover;border:1px solid #e5e7eb}
+a{color:#2563eb;text-decoration:none;font-weight:900}
+.h1{margin:0}
+.subtle{color:#6b7280;font-size:12px;margin-top:6px}
+@media(max-width:650px){.row{grid-template-columns:1fr}}

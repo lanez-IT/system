@@ -1,0 +1,10 @@
+ConsultLink Reminder Setup
+=========================
+Run this file on a schedule (for example every hour):
+  php /path/to/ConsultLink/cron/send_booking_reminders.php
+
+What it does:
+- finds approved bookings happening within the next 24 hours
+- sends one email reminder per booking
+- adds an in-app student notification
+- avoids duplicate reminders using the booking_reminders table

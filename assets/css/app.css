@@ -1,0 +1,8 @@
+:root{
+  --cl-primary:#1570EA;
+  --cl-bg:#E4F1FF;
+}
+
+body{
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}

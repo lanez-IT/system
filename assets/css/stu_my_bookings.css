@@ -1,0 +1,15 @@
+body{font-family:Arial, sans-serif;background:#faf7fa;margin:0}
+.wrap{max-width:1100px;margin:40px auto;padding:0 16px}
+.card{background:#c7e2fc;border-radius:12px;padding:22px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.btn{padding:10px 14px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px;border-bottom:1px solid #eee;text-align:left}
+.empty{text-align:center;color:#777}
+.pill{padding:4px 10px;border-radius:999px;font-size:12px;text-transform:capitalize}
+.pill.pending{background:#f9c75a}
+.pill.approved{background:#23f16b}
+.pill.rejected{background:#f43030}
+.pill.cancelled{background:#706e6e}
+.links{margin-top:16px}
+.links a{color:#2563eb;text-decoration:none}
